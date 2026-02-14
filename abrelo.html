@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ups 😳</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff416c,#ff4b2b,#1e3c72);
+    color:white;
+    overflow:hidden;
+}
+
+.container{
+    padding:20px;
+}
+
+h1{
+    font-size:28px;
+}
+
+#venado{
+    font-size:120px;
+    animation:mover 0.5s infinite alternate;
+}
+
+@keyframes mover{
+    from{transform:rotate(-10deg);}
+    to{transform:rotate(10deg);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div id="venado">🦌</div>
+    <h1>JAJAJA 😂</h1>
+    <p>Un venadito abrió este enlace 🦌😆</p>
+</div>
+
+<audio id="risa" autoplay>
+  <source src="https://www.myinstants.com/media/sounds/evil-laugh.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function(){
+    const audio = document.getElementById("risa");
+    audio.play().catch(() => {
+        console.log("El navegador bloqueó el autoplay 😅");
+    });
+};
+</script>
+
+</body>
+</html>
